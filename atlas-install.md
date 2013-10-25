@@ -5,7 +5,7 @@ make sure cpu throttling is off by:
 
 sudo apt-get install cpufrequtils
 
-sudo cpufreq-set -c 0 -g performance  (0 is the core number)
+sudo cpufreq-set -c 0 -g performance  (0 is the core number) (do this for all cpus)
 
 
 also make sure you have: g++, gcc, gfortran, make installed.
@@ -36,3 +36,5 @@ Steps:
 12. make time
 
 13. make install
+
+14. copy files from "include" and "lib" directories to whatever location you want
