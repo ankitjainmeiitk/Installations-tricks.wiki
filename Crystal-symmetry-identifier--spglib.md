@@ -37,3 +37,25 @@ http://spglib.sourceforge.net/
 18 sudo sp ./src/.libs/libsymspg.a /usr/local/lib/
 
 19 DONE....delete spglib directory
+
+
+
+ALTERNATE INSTALL ON SOME MACHINES
+
+1. 1. Download spglib from:
+
+http://spglib.sourceforge.net/
+
+2. tar xvfz spglib-1.0.5.tar.gz
+
+3. cd spglib-1.0.5  (cd to spglib directory)
+
+4. ./configure
+
+5. make
+
+6. sudo mkdir -p /usr/local/include/spglib
+
+7. sudo cp ./src/.libs/libsymspg.a /usr/local/lib
+
+8. sudo cp ./src/*.h /usr/local/include/spglib
