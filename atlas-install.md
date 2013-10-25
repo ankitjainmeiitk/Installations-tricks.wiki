@@ -13,7 +13,7 @@ Steps:
 
 1. Download ATLAS from http://sourceforge.net/projects/math-atlas/files
 
-2. Download LAPACK from http://www.netlib.org/lapack
+2. Download LAPACK from http://www.netlib.org/lapack 
 
 3. Extract ATLAS 
 
@@ -38,3 +38,10 @@ Steps:
 13. make install
 
 14. copy files from "include" and "lib" directories to whatever location you want
+
+sudo mkdir -p /usr/local/include/atlas
+sudo cp -r ./include/cblas.h /usr/local/include/atlas/
+sudo cp -r ./include/clapack.h /usr/local/include/atlas/
+sudo cp -r ./include/ /usr/local/include/atlas/
+sudo cp -r ./lib/ /usr/local/include/atlas/ 
+sudo cp -r ./lib/* /usr/local/lib/
