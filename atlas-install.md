@@ -40,8 +40,13 @@ Steps:
 14. copy files from "include" and "lib" directories to whatever location you want
 
 sudo mkdir -p /usr/local/include/atlas
+
 sudo cp -r ./include/cblas.h /usr/local/include/atlas/
+
 sudo cp -r ./include/clapack.h /usr/local/include/atlas/
+
 sudo cp -r ./include/ /usr/local/include/atlas/
+
 sudo cp -r ./lib/ /usr/local/include/atlas/ 
+
 sudo cp -r ./lib/* /usr/local/lib/
