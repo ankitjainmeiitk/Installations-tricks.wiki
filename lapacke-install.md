@@ -16,4 +16,10 @@ Steps:
 
 8. sudo cp -r lapacke/include/* /usr/local/include/lapack/
 
-9. sudo sp ./*.a /usr/local/lib/
+9. sudo cp ./*.a /usr/local/lib/
+
+10. sudo vi /usr/local/include/lapack/lapacke.h
+
+Now uncomment the lines saying:
+#define lapack_complex_float std::complex<float>
+#define lapack_complex_double std::complex<double>
