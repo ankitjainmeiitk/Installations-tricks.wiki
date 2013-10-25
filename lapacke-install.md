@@ -11,3 +11,9 @@ Steps:
 5. make (from lapack)
 
 6. make (from lapacke)
+
+7. sudo mkdir -p /usr/local/include/lapack/
+
+8. sudo cp -r lapacke/include/* /usr/local/include/lapack/
+
+9. sudo sp ./*.a /usr/local/lib/
