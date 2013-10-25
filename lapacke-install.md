@@ -21,5 +21,7 @@ Steps:
 10. sudo vi /usr/local/include/lapack/lapacke.h
 
 Now uncomment the lines saying:
+
 #define lapack_complex_float std::complex<float>
+
 #define lapack_complex_double std::complex<double>
