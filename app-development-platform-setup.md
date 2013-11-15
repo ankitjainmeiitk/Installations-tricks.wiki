@@ -17,7 +17,7 @@
 
 1. Download appropriate version of eclipse
 2. tar -zxvf eclipse* ./eclipse 
-3. sudo mv ./eclipse /usr/local/
+3. sudo mv ./eclipse /usr/local/ 
 4. export PATH=/usr/local/eclipse:$PATH
 
 - Android SDK
