@@ -14,17 +14,11 @@
         test it by sdvc$: java -version
 
 
-- Install eclipse
-
-1. Download appropriate version of eclipse
-2. tar -zxvf eclipse* ./eclipse 
-3. sudo mv ./eclipse /usr/local/ 
-4. export PATH=/usr/local/eclipse:$PATH
-
-
 - Android SDK
 
 1. Download android SDK from http://developer.android.com/sdk/index.html#download
-2. Extract the tar file at your desired location.
-3. Launch eclipse by going into ./eclipse/eclipse
+2. sudo tar -zxvf ./android_sdk* ./android_app
+3. sudo mv ./android_app /opt/
+4. export PATH=/opt/android_app:$PATH
+5. Launch eclipse by typing eclipse from terminal.
 4. DONE
