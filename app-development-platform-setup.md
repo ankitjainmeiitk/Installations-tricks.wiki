@@ -20,4 +20,9 @@
 3. sudo mv ./eclipse /usr/local/
 4. export PATH=/usr/local/eclipse:$PATH
 
+- Android SDK
 
+1. Download android SDK from http://developer.android.com/sdk/index.html#download
+2. Extract the tar file at your desired location.
+3. Launch eclipse by going into ./eclipse/eclipse
+4. DONE
