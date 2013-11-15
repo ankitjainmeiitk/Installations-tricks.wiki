@@ -19,6 +19,6 @@
 - Android SDK
 
 1. Download android SDK from http://developer.android.com/sdk/index.html#download
-2. sudo tar -zxvf ./adk_* ./android_app
-3. sudo -s chmod -R 755 /opt/android_app
+2. unzip -zxvf ./adt_* 
+3. mv adt_* ./android_app
 4. DONE
