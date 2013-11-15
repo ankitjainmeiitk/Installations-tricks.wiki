@@ -11,4 +11,4 @@
 9. sudo chmod a+x /usr/bin/javac
 10. sudo chmod a+x /usr/bin/javaws
 
-test it by sdvc$: java -version
+        test it by sdvc$: java -version
