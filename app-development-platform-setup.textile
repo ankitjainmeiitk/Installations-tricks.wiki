@@ -22,6 +22,6 @@
 2. sudo tar -zxvf ./adk_* ./android_app
 3. sudo mv ./android_app /opt/
 4. sudo -s chmod -R 755 /opt/android_app
-5. export PATH=/opt/android_app/eclipse:/opt/android_app/sdk/tools:/opt/android_app/sdk/platform-tools:$PATH
+5. add a line "export PATH=/opt/android_app/eclipse:/opt/android_app/sdk/tools:/opt/android_app/sdk/platform-tools:$PATH" into your /etc/profile file. You need sudo permission for this.
 6. Launch eclipse by typing eclipse from terminal.
 7. DONE
