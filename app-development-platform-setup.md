@@ -12,3 +12,9 @@
 10. sudo chmod a+x /usr/bin/javaws
 
         test it by sdvc$: java -version
+
+- Install eclipse
+
+1. Download appropriate version of eclipse
+2. tar -zxvf eclipse* ./eclipse 
+3. sudo mv ./eclipse /usr/local/
