@@ -10,8 +10,10 @@
 8. sudo chmod a+x /usr/bin/java
 9. sudo chmod a+x /usr/bin/javac
 10. sudo chmod a+x /usr/bin/javaws
-
+11. sudo apt-get install ia32-libs
         test it by sdvc$: java -version
+
+
 
 
 - Android SDK
