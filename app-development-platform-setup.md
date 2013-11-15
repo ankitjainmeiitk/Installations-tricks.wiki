@@ -1,0 +1,14 @@
+- Install JAVA JDK
+
+1. Download java jdk from oracle website suitable to your system.
+2. tar -xvf jdk-7*
+3. sudo mkdir /usr/lib/jvm
+4. sudo mv ./jdk1.7* /usr/lib/jvm/jdk1.7.0
+5 .sudo update-alternatives --install "/usr/bin/java" "java" "/usr/lib/jvm/jdk1.7.0/bin/java" 1
+6. sudo update-alternatives --install "/usr/bin/javac" "javac" "/usr/lib/jvm/jdk1.7.0/bin/javac" 1
+7. sudo update-alternatives --install "/usr/bin/javaws" "javaws" "/usr/lib/jvm/jdk1.7.0/bin/javaws" 1
+8. sudo chmod a+x /usr/bin/java
+9. sudo chmod a+x /usr/bin/javac
+10. sudo chmod a+x /usr/bin/javaws
+
+test it by sdvc$: java -version
