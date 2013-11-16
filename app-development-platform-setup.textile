@@ -14,11 +14,24 @@
         test it by sdvc$: java -version
 
 
+- Install eclipse
+1. download eclipse from http://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/kepler/SR1/eclipse-standard-kepler-SR1-linux-gtk-x86_64.tar.gz
+2. extract eclipse in your desired location
+3. run eclipse by calling eclipse from eclipse folder
 
+- Add ADK plugin in eclipse
+1. Open eclipse
+2. Go to help-> install new software
+3. Add https://dl-ssl.google.com/android/eclipse/ with the name adk
+4. Select development tools and click on next
 
-- Android SDK
+- Install Android SDK
+1. Download android SDK from http://developer.android.com/sdk/index.html
+2. Extract android sdk from tar file
+3. run ./tools/android
 
-1. Download android SDK from http://developer.android.com/sdk/index.html#download
-2. unzip -zxvf ./adt_* 
-3. mv adt_* ./android_app
-4. DONE
+- Configure eclipse with SDK
+1. Launch eclipse
+2. When ask for sdk, locate SDK path in preferences
+
+DONE
