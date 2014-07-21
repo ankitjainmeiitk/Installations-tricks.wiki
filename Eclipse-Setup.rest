@@ -65,3 +65,6 @@
 4. Browse and select the location of the Android SDK directory you recently downloaded and unpacked.
 
 5. Click Next.
+
+
+- Next go to eclipse > Window > Android SDK Manager and all the tools you need.
