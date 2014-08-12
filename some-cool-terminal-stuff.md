@@ -14,3 +14,5 @@ netstat -> for network usage
 iotop -> for disk i/o
 
 sar -> related to disk i/o
+
+watch -n 1 "(ps aux | awk '\$8 ~ /D/  { print \$0 }')"   -> checking for waiting disk i/o jobs
