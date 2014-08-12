@@ -10,3 +10,5 @@ pbsacct /var/spool/torque/server_priv/accounting/20130813   -> check for aug 13,
 pbsacct /var/spool/torque/server_priv/accounting/2013*   -> check for  2013
 
 netstat -> for network usage
+
+iotop -> for disk i/o
