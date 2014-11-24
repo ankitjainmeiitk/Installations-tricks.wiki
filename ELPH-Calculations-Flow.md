@@ -1,4 +1,4 @@
-1.  Run ald
+1. - Run ald
 
 2. - Run bands.cpp 
 
@@ -7,8 +7,6 @@
    - plotband.x to plot band and get the idea about nbands and stuff
 
 3. -  Run kpoint.x to create qpoints.dat file
-
-   - Run ald with fulldisp=disp to create qpoints_fine.dat file
 
 4. - Run epw.cpp
 
