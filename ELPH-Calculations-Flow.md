@@ -1,4 +1,4 @@
-1. - Run ald
+1. - Run ald with fulldisp=disp and ielph=yes
 
 2. - Run bands.cpp 
 
