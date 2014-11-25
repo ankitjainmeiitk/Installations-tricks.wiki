@@ -18,7 +18,7 @@ change "read  (iunigk, rec = recn) itmp, npw0, igk0, itmp1" to "read  (iunigk, r
 
 
 ADD THE FOLLOWING LINES TOWARDS THE END OF FILE BEFORE DEFINING FORMATS
-! added by Ankit
+
 * > ``#ifdef __PARA``
 * >    ``IF (my_pool_id == 0) THEN``
 * >       ``OPEN(unit=6633, file='./phonon_width.dat', access='APPEND',action='WRITE',position='APPEND')``
@@ -36,7 +36,7 @@ ADD THE FOLLOWING LINES TOWARDS THE END OF FILE BEFORE DEFINING FORMATS
 * >    ``ENDIF``
 * > ``#endif``
 
-> 6631 FORMAT(f10.4, f10.4,f10.4)
-> 6632 FORMAT(5x,f10.4, f10.4)
-> 6634 FORMAT('Smearing used is ', f10.6, ' meV')
+* > 6631 FORMAT(f10.4, f10.4,f10.4)
+* > 6632 FORMAT(5x,f10.4, f10.4)
+* > 6634 FORMAT('Smearing used is ', f10.6, ' meV')
 
