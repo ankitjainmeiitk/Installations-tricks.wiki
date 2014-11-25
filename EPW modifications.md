@@ -3,11 +3,15 @@
 imelt (rmelt) exceeds the integer upper limit in WRITE statement with string "Number of ep-matrix elements per pool". Calculate the imelt and rmelt, on the go in WRITE statements.
 
 
+
+
 **/readigk.f90**
 
 Change "lrigk = npwx + 3" to "lrigk = npwx + 5" for **parallel only**
 
 change "read  (iunigk, rec = recn) itmp, npw0, igk0, itmp1" to "read  (iunigk, rec = recn) itmp, itmp, npw0, igk0, itmp1" for **parallel only**
+
+
 
 
 **selfen_phon.f90**
@@ -31,4 +35,8 @@ ADD THE FOLLOWING LINES TOWARDS THE END OF FILE BEFORE DEFINING FORMATS
       `close(6633)    `
    `ENDIF`
 `#endif`
-! done by ANKIT
+
+> 6631 FORMAT(f10.4, f10.4,f10.4)
+> 6632 FORMAT(5x,f10.4, f10.4)
+> 6634 FORMAT('Smearing used is ', f10.6, ' meV')
+
