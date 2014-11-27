@@ -12,6 +12,6 @@
 
    - Run run.sh to do epw calculations
 
-5. - Copy phonon_width.dat file into input directory of ald
+5. - Copy phonon_width.elph file into input directory of ald
 
    - Run ald with fulldisp=full 
