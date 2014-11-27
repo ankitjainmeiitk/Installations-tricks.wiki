@@ -21,7 +21,7 @@ ADD THE FOLLOWING LINES TOWARDS THE END OF FILE BEFORE DEFINING FORMATS
 
 * > ``#ifdef __PARA``
 * >    ``IF (my_pool_id == 0) THEN``
-* >       ``OPEN(unit=6633, file='./phonon_width.dat', access='APPEND',action='WRITE',position='APPEND')``
+* >       ``OPEN(unit=6633, file='./phonon_width.elph', access='APPEND',action='WRITE',position='APPEND')``
 * >       ``IF(iq .eq. 1) THEN``
 * >          ``WRITE(6633,'(A)') 'q-point followed by frequency (meV) and phonon-linewidths (meV) for all modes. '``
 * >          ``WRITE(6633,6634) degaussw0*ryd2mev``
