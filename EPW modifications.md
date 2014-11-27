@@ -33,6 +33,21 @@ ADD THE FOLLOWING LINES TOWARDS THE END OF FILE BEFORE DEFINING FORMATS
 * >          ``WRITE(6633,6632) ryd2mev*wq, 2.0*gamma(imode)*ryd2mev``
 * >       ``ENDDO``
 * >       ``close(6633)    ``
+
+> ``* !phonon-electron coupling file``
+> ``*       OPEN(unit=7633, file='./coupling_phonon.elph', access='APPEND',action='WRITE',position='APPEND')``
+> ``*       IF(iq .eq. 1) THEN``
+> ``*          WRITE(7633,'(A)') 'q-point followed by frequency (meV) and el-ph coefficeints for all modes. '``
+> ``*          WRITE(7633,6634) degaussw0*ryd2mev``
+> ``*       ENDIF``
+> ``*       WRITE(7633,6631) xqf(1,iq),xqf(2,iq),xqf(3,iq) ``
+> ``*       DO imode = 1, nmodes``
+> ``*          wq = wf(imode,iq)``
+> ``*          WRITE(7633,6632) ryd2mev*wq, lambda_all(imode,iq,ismear)``
+> ``*       ENDDO``
+> ``*       close(7633)``
+
+
 * >    ``ENDIF``
 * > ``#endif``
 
