@@ -1,11 +1,3 @@
-**/ephwann_shuffle.f90**
-
-imelt (rmelt) exceeds the integer upper limit in WRITE statement with string "Number of ep-matrix elements per pool". Calculate the imelt and rmelt, on the go in WRITE statements.
-
-
-
-
-
 **selfen_phon.f90**
 
 
