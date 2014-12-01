@@ -5,14 +5,6 @@ imelt (rmelt) exceeds the integer upper limit in WRITE statement with string "Nu
 
 
 
-**/readigk.f90**
-
-Change "lrigk = npwx + 3" to "lrigk = npwx + 5" for **parallel only**
-
-change "read  (iunigk, rec = recn) itmp, npw0, igk0, itmp1" to "read  (iunigk, rec = recn) itmp, itmp, npw0, igk0, itmp1" for **parallel only**
-
-
-
 
 **selfen_phon.f90**
 
