@@ -153,6 +153,7 @@ EPW/src/selfen_elec.f90 towards the end of function "selfen_elec_fly" deallocati
             ikk = 2*ik-1
             ikq = ikk+1
          endif
+
          do ibnd=1,ibndmax-ibndmin + 1
             ekk = etf_all(ibndmin-1+ibnd,ikk) 
             write(1008,1119) ryd2ev*ekk, ryd2mev*sigmar_all(ibnd,ik), ryd2mev*sigmai_all(ibnd,ik) 
