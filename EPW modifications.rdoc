@@ -134,3 +134,31 @@ EPW/src/selfen_phon.f90 towards the end of function "selfen_phon_fly" just befor
    ENDIF
    #endif
    ! done by ANKIT
+
+EPW/src/selfen_elec.f90 towards the end of function "selfen_elec_fly" deallocating the variables
+
+     !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!1
+     !ADDED by ANKIT
+      1118 FORMAT(f12.6, f12.6,f12.6)
+      1119 FORMAT(5x,f12.6, f12.6,f12.6)
+      open(unit=1008, file='./electron_energy.elph', status='REPLACE')
+      write(1008,'(A)') 'kpoints, followed by all modes of that kpoint'
+      write(1008,'(A)') ' The values following kpoins are: eigen_value [energy] (eV), self_energy [real part] (meV), self_energy [imaginary part] (meV)'
+      write(1008,'(A)') 'Please note that electron-lifetimes are hbar/(2*imag_self_energy [3rd column]) in enteries following kpoint in his file'
+      do ik=1,nkstotf
+         write(1008,1118) xkf_all(1,ikk), xkf_all(2,ikk), xkf_all(3,ikk)
+         do ibnd=1,ibndmax-ibndmin + 1
+            if(lgamma) then
+               ikk = ik
+               ikq = ik
+            else
+               ikk = 2*ik-1
+               ikq = ikk+1
+            endif
+            ekk = etf_all(ibndmin-1+ibnd,ikk) 
+            write(1008,1119) ryd2ev*ekk, ryd2mev*sigmar_all(ibnd,ik), ryd2mev*sigmai_all(ibnd,ik) 
+         end do
+      end do
+      close(1008)
+     !ADDED by ANKIT
+     !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!111
