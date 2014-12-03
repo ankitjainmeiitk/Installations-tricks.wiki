@@ -146,6 +146,7 @@ EPW/src/selfen_elec.f90 towards the end of function "selfen_elec_fly" deallocati
       write(1008,'(A)') 'kpoints, followed by all modes of that kpoint'
       write(1008,'(A)') 'The values following kpoins are: eigen_value [energy] (eV), self_energy [real part] (meV), self_energy [imaginary part] (meV)'
       write(1008,'(A)') 'Please note that electron-lifetimes are hbar/(2*imag_self_energy [3rd column]) in enteries following kpoint in his file'
+      write(1008,*) ibndmax-ibndmin+1
       do ik=1,nksqtotf
          if(lgamma) then
             ikk = ik
