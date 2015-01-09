@@ -1,3 +1,5 @@
+(EPW works only with either normconserving PP or Vanderbilt ultrasoft PP)
+
 1. - Run ald with fulldisp=disp and ielph=yes
 
 2. - Run bands.cpp 
