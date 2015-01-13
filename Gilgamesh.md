@@ -1,4 +1,6 @@
 Default load modules:
- maui
- opt
- intel/intel64
+ -maui 
+
+ -opt
+
+ -intel/intel64
