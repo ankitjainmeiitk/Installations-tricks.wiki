@@ -1,6 +1,15 @@
 Default load modules:
- -maui 
- -opt
- -intel/intel64
+ -load maui 
+ -load opt
+ -load intel/intel64
 
-ALD
+ALD:
+ -load openmpi-psm-gcc
+
+EPW/espresso-4.0.3
+ -unload intel/intel64
+ -load intel/intel64_2
+ -load openmpi/intel_qlc
+
+ESPRESSO-5.0.3
+ - load openmpi/intel_qlc 
