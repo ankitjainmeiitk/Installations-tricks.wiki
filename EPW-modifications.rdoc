@@ -164,3 +164,11 @@ EPW/src/selfen_elec.f90 towards the end of function "selfen_elec_fly" deallocati
       close(1008)
      !ADDED by ANKIT
      !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!111
+
+./EPW/src/loadmesh.f90
+    after 
+        xkf_ (:, ikq) = xkf_ (:, ikk)
+        wkf_ ( ikq ) = 0.d0
+    add
+        wkf_ ( ikk ) = 2.0*wkf_(ikk)
+
