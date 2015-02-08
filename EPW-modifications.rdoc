@@ -121,7 +121,7 @@ EPW/src/selfen_phon.f90 towards the end of function "selfen_phon_fly" just befor
       !phonon-electron coupling file
       OPEN(unit=7633, file='./coupling_phonon.elph', access='APPEND',action='WRITE',position='APPEND')
       IF(iq .eq. 1) THEN
-         WRITE(7633,'(A)') 'q-point followed by frequency (meV) and el-ph coefficeints for all modes. '
+         WRITE(7633,'(A)') 'q-point followed by frequency (meV) and el-ph coefficeints (meV^(-1)) for all modes. '
          WRITE(7633,6634) degaussw0*ryd2mev
       ENDIF
       WRITE(7633,6631) xqf(1,iq),xqf(2,iq),xqf(3,iq) 
