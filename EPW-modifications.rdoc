@@ -127,7 +127,7 @@ EPW/src/selfen_phon.f90 towards the end of function "selfen_phon_fly" just befor
       WRITE(7633,6631) xqf(1,iq),xqf(2,iq),xqf(3,iq) 
       DO imode = 1, nmodes
          wq = wf(imode,iq)
-         WRITE(7633,6632) ryd2mev*wq, lambda_all(imode,iq,ismear)
+         WRITE(7633,6632) ryd2mev*wq, lambda_all(imode,iq,ismear)/ryd2mev
       ENDDO
       close(7633)
    
