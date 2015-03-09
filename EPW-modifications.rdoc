@@ -149,6 +149,7 @@ EPW/src/selfen_elec.f90 towards the end of function "selfen_elec_fly" deallocati
       write(1008,*) ibndmax-ibndmin+1
       write(1008,*) ibndmin - 1
       write(1008,*) ibndmax - 1
+      write(1008,*) nelec
       do ik=1,nksqtotf
          if(lgamma) then
             ikk = ik
