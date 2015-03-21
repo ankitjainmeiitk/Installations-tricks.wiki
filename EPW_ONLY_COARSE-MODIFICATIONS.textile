@@ -1,5 +1,6 @@
 W90/src/parameters.F90  towards the end of function "param_write_chkpt" 
    
+bc
    !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!1
    ! ADDED by ANKIT
    118 format(f12.6) 
