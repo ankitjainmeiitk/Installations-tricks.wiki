@@ -1,7 +1,6 @@
 W90/src/parameters.F90  towards the end of function "param_write_chkpt" 
-   
-bc
-   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!1
+
+<pre><code>   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!1
    ! ADDED by ANKIT
    118 format(f12.6) 
    open(unit=108, file='./W90ALD.elph', status='REPLACE')
@@ -95,8 +94,7 @@ bc
    ! ANKIT DONE
    !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!1
 
-
-
+</code></pre>
 
 
 EPH/src/ephwann_shuffle.f90  before 
