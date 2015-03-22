@@ -3,7 +3,7 @@ W90/src/parameters.F90  towards the end of function "param_write_chkpt"
 <pre><code>   
 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!1
    ! ADDED by ANKIT
-   118 format(f12.6) 
+   118 format(f40.20) 
    open(unit=108, file='./W90ALD.elph', status='REPLACE')
    
    ! real lattice vectors
@@ -117,7 +117,7 @@ ALLOCATE(do_q(nxqf))
    ! need to write the read file here
    IF (mpime.eq.ionode_id) THEN
    CALL start_clock ( 'epw_write' )
-   !FORMAT(f18.9)
+   1097 FORMAT(f40.20)
    open(unit=1096, file='/scratch/EPW.elph', status='REPLACE',access='stream',buffered='yes',action='write',form='formatted')
    
    ! write scalars first
@@ -148,7 +148,7 @@ ALLOCATE(do_q(nxqf))
       write(1096,*) ityp(nu)
    end do
    do nu=1,ntyp
-      write(1096,*) amass(nu)
+      write(1096,1097) amass(nu)
    end do
 
    !epmatw17
@@ -157,8 +157,8 @@ ALLOCATE(do_q(nxqf))
          do ik=1,nrr_k
             do iq=1,nrr_q
                do imode=1,nmodes
-                  write(1096,*) AIMAG(epmatw17(ibnd,jbnd,ik,iq,imode)*CMPLX(0.0,1.0)) ! real part 
-                  write(1096,*) AIMAG(epmatw17(ibnd,jbnd,ik,iq,imode)) ! imaginary part 
+                  write(1096,1097) AIMAG(epmatw17(ibnd,jbnd,ik,iq,imode)*CMPLX(0.0,1.0)) ! real part 
+                  write(1096,1097) AIMAG(epmatw17(ibnd,jbnd,ik,iq,imode)) ! imaginary part 
                end do
             end do
          end do
@@ -169,8 +169,8 @@ ALLOCATE(do_q(nxqf))
    do ibnd=1,nbndsub
       do jbnd=1,nbndsub
          do ik=1,nrr_k
-            write(1096,*) AIMAG(chw(ibnd,jbnd,ik)*CMPLX(0.0,1.0)) ! real part 
-            write(1096,*) AIMAG(chw(ibnd,jbnd,ik)) ! imaginary part 
+            write(1096,1097) AIMAG(chw(ibnd,jbnd,ik)*CMPLX(0.0,1.0)) ! real part 
+            write(1096,1097) AIMAG(chw(ibnd,jbnd,ik)) ! imaginary part 
          end do
       end do
    end do
@@ -180,8 +180,8 @@ ALLOCATE(do_q(nxqf))
    do ibnd=1,nmodes
       do jbnd=1,nmodes
          do ik=1,nrr_q
-            write(1096,*) AIMAG(rdw(ibnd,jbnd,ik)*CMPLX(0.0,1.0)) ! real part 
-            write(1096,*) AIMAG(rdw(ibnd,jbnd,ik)) ! imaginary part 
+            write(1096,1097) AIMAG(rdw(ibnd,jbnd,ik)*CMPLX(0.0,1.0)) ! real part 
+            write(1096,1097) AIMAG(rdw(ibnd,jbnd,ik)) ! imaginary part 
          end do
       end do
    end do
