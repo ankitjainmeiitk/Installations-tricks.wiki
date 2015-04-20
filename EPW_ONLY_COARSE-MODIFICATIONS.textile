@@ -115,7 +115,7 @@ ALLOCATE(do_q(nxqf))
 !========================================================================================  
    ! MODIFIED by ANKIT
    ! need to write the read file here
-   IF (mpime.eq.ionode_id) THEN
+   IF (root_pool.eq.me_pool) THEN
    CALL start_clock ( 'epw_write' )
    1097 FORMAT(f40.20)
    open(unit=1096, file='/scratch/EPW.elph', status='REPLACE',access='stream',buffered='yes',action='write',form='formatted')
@@ -192,6 +192,7 @@ ALLOCATE(do_q(nxqf))
    CALL print_clock ( 'epw_write' )
    endif
    CALL mp_barrier()
+   call sleep(10000000)
    stop
    !......... writing done
    ! nothing will be executed after this
