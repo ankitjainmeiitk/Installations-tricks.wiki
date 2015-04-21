@@ -187,12 +187,12 @@ ALLOCATE(do_q(nxqf))
    end do
    close(1096)
 
-   call system('/bin/mv /scratch/EPW.elph ./')
+   !call system('/bin/mv /scratch/EPW.elph ./')
    CALL stop_clock ( 'epw_write' )
    CALL print_clock ( 'epw_write' )
    endif
    CALL mp_barrier()
-   call sleep(10000000)
+   !call sleep(10000000)
    stop
    !......... writing done
    ! nothing will be executed after this
