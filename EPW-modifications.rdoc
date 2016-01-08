@@ -94,7 +94,99 @@ W90/src/parameters.F90  towards the end of function "param_write_chkpt"
    ! ANKIT DONE
    !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!1
 
+EPW/src/ephwann_shuffle.f90 after finishing "IF (epf_mem) then" loop
+   !========================================================================================  
+   ! MODIFIED by ANKIT
+   ! need to write the read file here
+   IF (root_pool.eq.me_pool) THEN
+   CALL start_clock ( 'epw_write' )
+   1097 FORMAT(f30.15)
+   open(unit=1096, file='./EPW.elph', status='REPLACE',access='stream',buffered='yes',action='write',form='formatted')
+   
+   ! write scalars first
+   write(1096,*) nelec
+   write(1096,*) nmodes
+   write(1096,*) nrr_q
+   write(1096,*) nrr_k
+   write(1096,*) nat
+   write(1096,*) ntyp
+   write(1096,*) nbndsub
 
+
+   ! irvec, ndegen
+   do ik=1,nrr_k
+      do nu=1,3
+         write(1096,*) irvec(nu,ik)
+      end do
+   end do
+   do iq=1,nrr_q
+      write(1096,*) ndegen_q(iq)
+   end do
+   do ik=1,nrr_k
+      write(1096,*) ndegen_k(ik)
+   end do
+
+   ! mass and type
+   do nu=1,nat
+      write(1096,*) ityp(nu)
+   end do
+   do nu=1,ntyp
+      write(1096,1097) amass(nu)
+   end do
+
+   !epmatw17
+   do ibnd=1,nbndsub
+      do jbnd=1,nbndsub
+         do ik=1,nrr_k
+            do iq=1,nrr_q
+               do imode=1,nmodes
+                  write(1096,1097) AIMAG(epmatw17(ibnd,jbnd,ik,iq,imode)*CMPLX(0.0,1.0)) ! real part 
+                  write(1096,1097) AIMAG(epmatw17(ibnd,jbnd,ik,iq,imode)) ! imaginary part 
+               end do
+            end do
+         end do
+      end do
+   end do
+
+   ! chw
+   do ibnd=1,nbndsub
+      do jbnd=1,nbndsub
+         do ik=1,nrr_k
+            write(1096,1097) AIMAG(chw(ibnd,jbnd,ik)*CMPLX(0.0,1.0)) ! real part 
+            write(1096,1097) AIMAG(chw(ibnd,jbnd,ik)) ! imaginary part 
+         end do
+      end do
+   end do
+
+
+   ! rdw
+   do ibnd=1,nmodes
+      do jbnd=1,nmodes
+         do ik=1,nrr_q
+            write(1096,1097) AIMAG(rdw(ibnd,jbnd,ik)*CMPLX(0.0,1.0)) ! real part 
+            write(1096,1097) AIMAG(rdw(ibnd,jbnd,ik)) ! imaginary part 
+         end do
+      end do
+   end do
+   close(1096)
+
+   !call system('/bin/cp /scratch/EPW.elph ./')
+   CALL stop_clock ( 'epw_write' )
+   CALL print_clock ( 'epw_write' )
+   endif
+   CALL mp_barrier()
+   !call sleep(10000000)
+   stop
+   !......... writing done
+   ! nothing will be executed after this
+   !========================================================================================  
+  
+  
+
+
+
+
+--- NEEDED IF SELFENERGY CALCULATIONS IN EPW
 
 EPW/src/selfen_phon.f90 towards the end of function "selfen_phon_fly" just before exiting the "smears" loop 
    ! added by Ankit
