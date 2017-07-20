@@ -95,3 +95,9 @@ W90/src/parameters.F90  towards the end of function "param_write_chkpt"
    close(108)
    ! ANKIT DONE
    !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!1
+
+
+
+EPH/src/ephwann_shuffle.f90 towards the starting of the file
+
+ USE ions_base,     ONLY : nat,  ntyp => nsp
