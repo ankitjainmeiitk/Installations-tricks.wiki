@@ -132,6 +132,7 @@ EPH/src/ephwann_shuffle.f90 before calling a loop over parallel_k for selfen_pho
    else
       write(1096,*) 0
    endif
+   write(1096,*) omega
    do ibnd=1,3
       do jbnd=1,3
          write(1096,*)  at(ibnd,jbnd)
