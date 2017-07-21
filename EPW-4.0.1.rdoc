@@ -144,7 +144,7 @@ EPH/src/ephwann_shuffle.f90 before calling a loop over parallel_k for selfen_pho
    end do
    do ik=1,nat
       do ibnd=1,3
-         write(1096,*) tau(ik, ibnd)
+         write(1096,*) tau(ibnd, ik)
       end do
    end do
    do ibnd=1,3
